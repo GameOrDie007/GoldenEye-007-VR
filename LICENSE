@@ -1,0 +1,62 @@
+GoldenEye 007 VR, a Game Or Die port
+Copyright (c) 2026 Game Or Die. All rights reserved.
+
+This download is free to install and play on your own computer and headset.
+Nothing else is licensed. No part of it may be copied, shared from anywhere
+but Game Or Die's own release page, modified, decompiled, disassembled,
+reverse engineered, sold, re-uploaded or used in another project, in whole
+or in part, without Game Or Die's written permission.
+
+What this covers: Game Or Die's own work in this download: the VR mod, the
+Holodeck and its Firing Range, the Game Or Die Features layer, the bots'
+personalities and Nemesis, Game Or Die Hands and the guns, watch and
+magazines, the VR Options, the online servers' code, the installers and
+scripts, the Game Tome's own pages, the models, the sounds and the art.
+
+What it does not cover, and grants no rights to: GoldenEye 007 itself, its
+ROM, its code (original or decompiled) and its data, and its names and
+trademarks (they belong to Rare, Nintendo, MGM, EON and their other owners).
+No ROM is in this download: you need your own GoldenEye 007 (USA) ROM.
+
+Project Midas: GoldenEye 007 VR is built on Project Midas, the GoldenEye PC
+port by murkantor and the Project Midas contributors
+(https://github.com/murkantor/Project-Midas). The Project Midas code is
+theirs, under their MIT license, printed in full at the end of this file.
+That license covers only their code.
+
+Other people's parts keep their own licenses: the Fast3D renderer, SDL2,
+SDL_GameControllerDB, ENet, the Perfect Dark decompilation's bot code, the
+OpenXR loader, the WABT wasm2c runtime, wasi-libc, the LLVM and GCC runtimes,
+winpthreads, stb_image and stb_truetype, inflate, and the Michroma and TeX Gyre
+Heros fonts. They are listed with their texts in THIRD_PARTY_NOTICES.txt
+in the download. Those licenses cover only those parts.
+
+The names "GoldenEye 007 VR" and "Game Or Die", and the Game Or Die logo, are
+not licensed.
+
+THIS DOWNLOAD IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND.
+
+---------------------------------------------------------------------------
+Project Midas's license
+
+MIT License
+
+Copyright (c) 2026 murkantor and Project Midas contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
