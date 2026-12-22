@@ -12,6 +12,11 @@ and modded ROMs won't work.
 
 ### PC VR
 
+**The easy way (Windows):** download **[GoldenEye 007 VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/GoldenEye.007.VR.Installer.exe)**, double-click it and press **INSTALL**.
+On Linux? [Get the Linux beta](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/tag/linux).
+
+Or by hand:
+
 1. Download `GoldenEye-007-VR-1.0.1-PCVR.zip` from the
    [latest release](../../releases/latest) and unzip it.
 2. Run `Setup.bat`. If it can't find your ROM, drop the file on the window.
