@@ -12,7 +12,7 @@ and modded ROMs won't work.
 
 ### PC VR
 
-1. Download `GoldenEye-007-VR-1.0-PCVR.zip` from the
+1. Download `GoldenEye-007-VR-1.0.1-PCVR.zip` from the
    [latest release](../../releases/latest) and unzip it.
 2. Run `Setup.bat`. If it can't find your ROM, drop the file on the window.
 3. Start the game from the desktop shortcut.
@@ -20,7 +20,7 @@ and modded ROMs won't work.
 ### Quest 3
 
 1. Turn on developer mode for your headset in the Meta Horizon app.
-2. Download `GoldenEye-007-VR-1.0-Quest-and-Steam-Frame.zip` from the
+2. Download `GoldenEye-007-VR-1.0.1-Quest-and-Steam-Frame.zip` from the
    [latest release](../../releases/latest) and unzip it.
 3. Plug the headset into your PC and run `Setup.bat`.
 4. In the headset, open your Library, then Unknown Sources.
@@ -32,14 +32,15 @@ and modded ROMs won't work.
 3. Run `Setup Steam Frame.bat` and accept the pairing on the Frame.
 4. Start the game from your Library.
 
-To update, download the new zip and run Setup again. You keep your saves and
-settings.
+To update, download the new zip and run Setup again. You keep your mission
+progress and settings. Save States only load in the version that made them.
 
 ## Playing
 
 * You start in the Holodeck. Fit your hands and guns, try the firing range,
   then walk through the gameplay door for the main menu.
 * Look at the watch on your left wrist to pause, or press Menu.
+* In menus, use the stick and A, or hold the right grip to point.
 * VR Options are in the pause menu. Every button is on the Controls page.
 * Hold both palms up to open the Game Tome, the game's manual.
 
