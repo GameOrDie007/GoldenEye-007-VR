@@ -17,7 +17,7 @@ On Linux? [Get the Linux beta](https://github.com/GameOrDie007/Game-Or-Die-Insta
 
 Or by hand:
 
-1. Download `GoldenEye-007-VR-1.0.1-PCVR.zip` from the
+1. Download `GoldenEye-007-VR-1.0.2-PCVR.zip` from the
    [latest release](../../releases/latest) and unzip it.
 2. Run `Setup.bat`. If it can't find your ROM, drop the file on the window.
 3. Start the game from the desktop shortcut.
@@ -25,7 +25,7 @@ Or by hand:
 ### Quest 3
 
 1. Turn on developer mode for your headset in the Meta Horizon app.
-2. Download `GoldenEye-007-VR-1.0.1-Quest-and-Steam-Frame.zip` from the
+2. Download `GoldenEye-007-VR-1.0.2-Quest-and-Steam-Frame.zip` from the
    [latest release](../../releases/latest) and unzip it.
 3. Plug the headset into your PC and run `Setup.bat`.
 4. In the headset, open your Library, then Unknown Sources.
