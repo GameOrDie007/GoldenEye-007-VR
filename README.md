@@ -17,7 +17,7 @@ On Linux? [Get the Linux beta](https://github.com/GameOrDie007/Game-Or-Die-Insta
 
 Or by hand:
 
-1. Download `GoldenEye-007-VR-1.0.2-PCVR.zip` from the
+1. Download `GoldenEye-007-VR-1.0.3-PCVR.zip` from the
    [latest release](../../releases/latest) and unzip it.
 2. Run `Setup.bat`. If it can't find your ROM, drop the file on the window.
 3. Start the game from the desktop shortcut.
@@ -25,7 +25,7 @@ Or by hand:
 ### Quest 3
 
 1. Turn on developer mode for your headset in the Meta Horizon app.
-2. Download `GoldenEye-007-VR-1.0.2-Quest-and-Steam-Frame.zip` from the
+2. Download `GoldenEye-007-VR-1.0.3-Quest-and-Steam-Frame.zip` from the
    [latest release](../../releases/latest) and unzip it.
 3. Plug the headset into your PC and run `Setup.bat`.
 4. In the headset, open your Library, then Unknown Sources.
@@ -46,7 +46,8 @@ progress and settings. Save States only load in the version that made them.
   then walk through the gameplay door for the main menu.
 * Look at the watch on your left wrist to pause, or press Menu.
 * In menus, use the stick and A, or hold the right grip to point.
-* VR Options are in the pause menu. Every button is on the Controls page.
+* Game Or Die Options is in the pause menu and in the main menu's Options.
+  Every button is on its Controls page.
 * Hold both palms up to open the Game Tome, the game's manual.
 
 ## FAQ
@@ -55,7 +56,7 @@ progress and settings. Save States only load in the version that made them.
 Yes, online with bots. PC VR can play bots offline too.
 
 **Is there a left-handed mode?**
-Yes, it's called Leftorium and it's in VR Options.
+Yes, it's called Leftorium and it's in Game Or Die Options.
 
 **Why did it start on my monitor?**
 Connect your headset before you start the game. If you're streaming from your
